@@ -1,0 +1,85 @@
+* {
+	box-sizing: border-box;
+}
+
+
+body {
+		background-image: url("coffee.jpg.jpg");
+		background-size: cover;          /* Scales image to cover entire area */
+		background-repeat: no-repeat;    /* Prevents tiling */
+		background-position: center;     /* Centers the image */
+		background-attachment: fixed;    /* Optional: keeps image fixed on scroll */
+	}
+}
+
+#topmid {
+	border: 0px solid #faf6f6;
+	color: #f8f4f4;
+	text-align: center;
+	font-weight: bold;
+	margin: auto;
+	font-style: oblique;
+	font-size: 25px;
+	text-shadow: 2px 2px #d266ef;
+}
+
+.tab {
+	font-weight: bold;
+	margin: auto;
+	width:35%;
+	text-align:center;
+}
+
+.tab tr {
+	border: 1px black hidden;
+	border-radius: 10px;
+	background-color: #65f4e9;
+	font-size: 22px;
+	float:left;
+	padding-left:17%;
+	padding-bottom:5px;
+	padding-top:2px;
+	margin-bottom:10px;
+	width:100%;
+}
+
+a:hover {
+	color: #d31546;
+}
+
+a:link {
+	color: black;
+	text-decoration: none;
+}
+
+header  nav li :hover{
+	border-bottom: 2px #f33c92 solid;
+	border-radius: 10px;
+	color: #d93bec;
+	padding-bottom:2px;
+}
+
+header  nav li{
+    display: table;
+    height: 80%;
+    float: left;
+    margin-right: 20px;
+	padding-left: 10px;
+
+}
+
+header  nav a{
+    color: #ffffff;
+}
+
+header nav li a.active {
+	border-bottom: 2px #ffff80 solid;
+	border-radius: 10px;
+	color: #ffff80;
+	padding-bottom:2px;
+}
+
+
+.holds-the-iframe {
+	background: url(loader.gif) center center no-repeat;
+}
